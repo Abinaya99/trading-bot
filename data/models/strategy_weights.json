@@ -1,0 +1,9 @@
+{
+  "macd_rsi": 0.18,
+  "vwap": 0.15,
+  "opening_range": 0.15,
+  "news_sentiment": 0.13,
+  "bollinger_bands": 0.14,
+  "momentum": 0.13,
+  "social_sentiment": 0.12
+}
